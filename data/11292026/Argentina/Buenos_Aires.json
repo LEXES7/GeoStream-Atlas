@@ -1,0 +1,22 @@
+{
+  "date": "11292026",
+  "iso_date": "2026-11-29",
+  "country": "Argentina",
+  "city": "Buenos Aires",
+  "latitude": -34.6037,
+  "longitude": -58.3816,
+  "temperature_c": 24.1,
+  "temperature_max_c": 31.9,
+  "temperature_min_c": 23.0,
+  "apparent_temperature_c": 24.5,
+  "humidity_pct": 55,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 0,
+  "wind_speed_kmh": 7.5,
+  "wind_direction_deg": 339,
+  "surface_pressure_hpa": 1011.9,
+  "pressure_msl_hpa": 1014.0,
+  "uv_index_max": 9.1,
+  "weather_code": 0,
+  "observed_at": "2026-11-29T02:45"
+}

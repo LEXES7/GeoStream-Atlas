@@ -1,0 +1,22 @@
+{
+  "date": "11292026",
+  "iso_date": "2026-11-29",
+  "country": "Ethiopia",
+  "city": "Addis Ababa",
+  "latitude": 9.03,
+  "longitude": 38.74,
+  "temperature_c": 17.2,
+  "temperature_max_c": 23.9,
+  "temperature_min_c": 11.3,
+  "apparent_temperature_c": 15.2,
+  "humidity_pct": 51,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 3,
+  "wind_speed_kmh": 8.0,
+  "wind_direction_deg": 104,
+  "surface_pressure_hpa": 772.5,
+  "pressure_msl_hpa": 1022.1,
+  "uv_index_max": 6.55,
+  "weather_code": 0,
+  "observed_at": "2026-11-29T08:45"
+}

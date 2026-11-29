@@ -1,0 +1,22 @@
+{
+  "date": "11292026",
+  "iso_date": "2026-11-29",
+  "country": "French Polynesia",
+  "city": "Papeete",
+  "latitude": -17.5516,
+  "longitude": -149.5585,
+  "temperature_c": 21.8,
+  "temperature_max_c": 28.8,
+  "temperature_min_c": 20.4,
+  "apparent_temperature_c": 25.9,
+  "humidity_pct": 98,
+  "precipitation_mm": 2.4,
+  "cloud_cover_pct": 72,
+  "wind_speed_kmh": 3.5,
+  "wind_direction_deg": 332,
+  "surface_pressure_hpa": 1000.0,
+  "pressure_msl_hpa": 1012.8,
+  "uv_index_max": 9.05,
+  "weather_code": 51,
+  "observed_at": "2026-11-28T19:45"
+}
