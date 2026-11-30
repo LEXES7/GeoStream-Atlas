@@ -1,0 +1,22 @@
+{
+  "date": "11302026",
+  "iso_date": "2026-11-30",
+  "country": "Netherlands",
+  "city": "Amsterdam",
+  "latitude": 52.3676,
+  "longitude": 4.9041,
+  "temperature_c": 3.6,
+  "temperature_max_c": 7.4,
+  "temperature_min_c": 2.5,
+  "apparent_temperature_c": 0.1,
+  "humidity_pct": 98,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 100,
+  "wind_speed_kmh": 13.3,
+  "wind_direction_deg": 188,
+  "surface_pressure_hpa": 1025.3,
+  "pressure_msl_hpa": 1025.9,
+  "uv_index_max": 1.2,
+  "weather_code": 45,
+  "observed_at": "2026-11-30T07:30"
+}

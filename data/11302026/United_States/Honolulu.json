@@ -1,0 +1,22 @@
+{
+  "date": "11302026",
+  "iso_date": "2026-11-30",
+  "country": "United States",
+  "city": "Honolulu",
+  "latitude": 21.3069,
+  "longitude": -157.8583,
+  "temperature_c": 20.5,
+  "temperature_max_c": 24.3,
+  "temperature_min_c": 19.2,
+  "apparent_temperature_c": 20.9,
+  "humidity_pct": 86,
+  "precipitation_mm": 4.1,
+  "cloud_cover_pct": 52,
+  "wind_speed_kmh": 17.4,
+  "wind_direction_deg": 44,
+  "surface_pressure_hpa": 1018.8,
+  "pressure_msl_hpa": 1019.3,
+  "uv_index_max": 6.05,
+  "weather_code": 51,
+  "observed_at": "2026-11-29T20:30"
+}

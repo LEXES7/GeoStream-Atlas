@@ -1,0 +1,22 @@
+{
+  "date": "11302026",
+  "iso_date": "2026-11-30",
+  "country": "Nigeria",
+  "city": "Lagos",
+  "latitude": 6.5244,
+  "longitude": 3.3792,
+  "temperature_c": 27.2,
+  "temperature_max_c": 30.2,
+  "temperature_min_c": 26.2,
+  "apparent_temperature_c": 33.5,
+  "humidity_pct": 93,
+  "precipitation_mm": 6.6,
+  "cloud_cover_pct": 26,
+  "wind_speed_kmh": 7.0,
+  "wind_direction_deg": 252,
+  "surface_pressure_hpa": 1011.1,
+  "pressure_msl_hpa": 1012.0,
+  "uv_index_max": 7.6,
+  "weather_code": 1,
+  "observed_at": "2026-11-30T07:30"
+}

@@ -1,0 +1,22 @@
+{
+  "date": "11302026",
+  "iso_date": "2026-11-30",
+  "country": "Senegal",
+  "city": "Dakar",
+  "latitude": 14.7167,
+  "longitude": -17.4677,
+  "temperature_c": 24.5,
+  "temperature_max_c": 27.0,
+  "temperature_min_c": 24.5,
+  "apparent_temperature_c": 27.3,
+  "humidity_pct": 80,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 100,
+  "wind_speed_kmh": 10.2,
+  "wind_direction_deg": 58,
+  "surface_pressure_hpa": 1011.6,
+  "pressure_msl_hpa": 1016.1,
+  "uv_index_max": 4.7,
+  "weather_code": 3,
+  "observed_at": "2026-11-30T06:30"
+}

@@ -1,0 +1,22 @@
+{
+  "date": "11302026",
+  "iso_date": "2026-11-30",
+  "country": "Kenya",
+  "city": "Nairobi",
+  "latitude": -1.2921,
+  "longitude": 36.8219,
+  "temperature_c": 21.6,
+  "temperature_max_c": 27.2,
+  "temperature_min_c": 15.6,
+  "apparent_temperature_c": 21.9,
+  "humidity_pct": 65,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 100,
+  "wind_speed_kmh": 11.9,
+  "wind_direction_deg": 38,
+  "surface_pressure_hpa": 842.5,
+  "pressure_msl_hpa": 1018.6,
+  "uv_index_max": 9.2,
+  "weather_code": 3,
+  "observed_at": "2026-11-30T09:30"
+}
