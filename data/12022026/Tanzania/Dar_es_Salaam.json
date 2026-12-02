@@ -1,0 +1,22 @@
+{
+  "date": "12022026",
+  "iso_date": "2026-12-02",
+  "country": "Tanzania",
+  "city": "Dar es Salaam",
+  "latitude": -6.7924,
+  "longitude": 39.2083,
+  "temperature_c": 31.9,
+  "temperature_max_c": 32.0,
+  "temperature_min_c": 27.4,
+  "apparent_temperature_c": 38.4,
+  "humidity_pct": 64,
+  "precipitation_mm": 2.4,
+  "cloud_cover_pct": 22,
+  "wind_speed_kmh": 13.2,
+  "wind_direction_deg": 61,
+  "surface_pressure_hpa": 1004.8,
+  "pressure_msl_hpa": 1011.8,
+  "uv_index_max": 8.55,
+  "weather_code": 1,
+  "observed_at": "2026-12-02T13:15"
+}

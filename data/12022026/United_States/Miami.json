@@ -1,0 +1,22 @@
+{
+  "date": "12022026",
+  "iso_date": "2026-12-02",
+  "country": "United States",
+  "city": "Miami",
+  "latitude": 25.7617,
+  "longitude": -80.1918,
+  "temperature_c": 23.2,
+  "temperature_max_c": 27.3,
+  "temperature_min_c": 23.1,
+  "apparent_temperature_c": 26.2,
+  "humidity_pct": 83,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 100,
+  "wind_speed_kmh": 6.3,
+  "wind_direction_deg": 77,
+  "surface_pressure_hpa": 1018.5,
+  "pressure_msl_hpa": 1019.1,
+  "uv_index_max": 4.75,
+  "weather_code": 3,
+  "observed_at": "2026-12-02T05:15"
+}

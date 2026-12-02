@@ -1,0 +1,22 @@
+{
+  "date": "12022026",
+  "iso_date": "2026-12-02",
+  "country": "United States",
+  "city": "Chicago",
+  "latitude": 41.8781,
+  "longitude": -87.6298,
+  "temperature_c": 0.5,
+  "temperature_max_c": 10.6,
+  "temperature_min_c": 0.1,
+  "apparent_temperature_c": -2.9,
+  "humidity_pct": 89,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 3,
+  "wind_speed_kmh": 7.9,
+  "wind_direction_deg": 189,
+  "surface_pressure_hpa": 988.2,
+  "pressure_msl_hpa": 1018.3,
+  "uv_index_max": 2.35,
+  "weather_code": 0,
+  "observed_at": "2026-12-02T04:15"
+}

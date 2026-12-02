@@ -1,0 +1,22 @@
+{
+  "date": "12022026",
+  "iso_date": "2026-12-02",
+  "country": "Taiwan",
+  "city": "Taipei",
+  "latitude": 25.033,
+  "longitude": 121.5654,
+  "temperature_c": 21.9,
+  "temperature_max_c": 28.4,
+  "temperature_min_c": 16.1,
+  "apparent_temperature_c": 25.1,
+  "humidity_pct": 85,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 34,
+  "wind_speed_kmh": 1.9,
+  "wind_direction_deg": 17,
+  "surface_pressure_hpa": 1019.5,
+  "pressure_msl_hpa": 1020.9,
+  "uv_index_max": 5.35,
+  "weather_code": 1,
+  "observed_at": "2026-12-02T18:15"
+}
