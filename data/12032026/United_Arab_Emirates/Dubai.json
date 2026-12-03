@@ -1,0 +1,22 @@
+{
+  "date": "12032026",
+  "iso_date": "2026-12-03",
+  "country": "United Arab Emirates",
+  "city": "Dubai",
+  "latitude": 25.2048,
+  "longitude": 55.2708,
+  "temperature_c": 29.1,
+  "temperature_max_c": 30.4,
+  "temperature_min_c": 24.7,
+  "apparent_temperature_c": 29.8,
+  "humidity_pct": 45,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 57,
+  "wind_speed_kmh": 9.7,
+  "wind_direction_deg": 195,
+  "surface_pressure_hpa": 1013.5,
+  "pressure_msl_hpa": 1014.2,
+  "uv_index_max": 4.55,
+  "weather_code": 0,
+  "observed_at": "2026-12-03T18:30"
+}
