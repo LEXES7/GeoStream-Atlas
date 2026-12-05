@@ -1,0 +1,22 @@
+{
+  "date": "12052026",
+  "iso_date": "2026-12-05",
+  "country": "Saudi Arabia",
+  "city": "Riyadh",
+  "latitude": 24.7136,
+  "longitude": 46.6753,
+  "temperature_c": 15.0,
+  "temperature_max_c": 24.9,
+  "temperature_min_c": 14.6,
+  "apparent_temperature_c": 12.9,
+  "humidity_pct": 55,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 0,
+  "wind_speed_kmh": 7.1,
+  "wind_direction_deg": 137,
+  "surface_pressure_hpa": 945.2,
+  "pressure_msl_hpa": 1018.5,
+  "uv_index_max": 5.45,
+  "weather_code": 0,
+  "observed_at": "2026-12-05T05:15"
+}
