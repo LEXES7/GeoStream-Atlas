@@ -5,9 +5,9 @@
   "region": "Pacific Ocean",
   "latitude": -5.0,
   "longitude": -90.0,
-  "sea_surface_temperature_c": 28.3,
+  "sea_surface_temperature_c": 28.5,
   "sst_max_c": 28.5,
   "sst_min_c": 28.3,
-  "wave_height_m": 1.6,
-  "observed_at": "2026-12-05T06:45"
+  "wave_height_m": 1.48,
+  "observed_at": "2026-12-05T15:30"
 }
