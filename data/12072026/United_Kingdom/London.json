@@ -1,0 +1,22 @@
+{
+  "date": "12072026",
+  "iso_date": "2026-12-07",
+  "country": "United Kingdom",
+  "city": "London",
+  "latitude": 51.5074,
+  "longitude": -0.1278,
+  "temperature_c": 8.6,
+  "temperature_max_c": 8.8,
+  "temperature_min_c": 7.1,
+  "apparent_temperature_c": 6.6,
+  "humidity_pct": 81,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 100,
+  "wind_speed_kmh": 5.8,
+  "wind_direction_deg": 156,
+  "surface_pressure_hpa": 1039.1,
+  "pressure_msl_hpa": 1041.1,
+  "uv_index_max": 0.2,
+  "weather_code": 3,
+  "observed_at": "2026-12-07T03:00"
+}

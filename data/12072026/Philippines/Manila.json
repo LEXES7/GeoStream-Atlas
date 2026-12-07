@@ -1,0 +1,22 @@
+{
+  "date": "12072026",
+  "iso_date": "2026-12-07",
+  "country": "Philippines",
+  "city": "Manila",
+  "latitude": 14.5995,
+  "longitude": 120.9842,
+  "temperature_c": 32.6,
+  "temperature_max_c": 34.1,
+  "temperature_min_c": 25.0,
+  "apparent_temperature_c": 36.3,
+  "humidity_pct": 48,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 26,
+  "wind_speed_kmh": 9.4,
+  "wind_direction_deg": 91,
+  "surface_pressure_hpa": 1012.6,
+  "pressure_msl_hpa": 1013.6,
+  "uv_index_max": 7.0,
+  "weather_code": 1,
+  "observed_at": "2026-12-07T11:00"
+}
