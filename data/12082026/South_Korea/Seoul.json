@@ -1,0 +1,22 @@
+{
+  "date": "12082026",
+  "iso_date": "2026-12-08",
+  "country": "South Korea",
+  "city": "Seoul",
+  "latitude": 37.5665,
+  "longitude": 126.978,
+  "temperature_c": 7.5,
+  "temperature_max_c": 8.0,
+  "temperature_min_c": 6.0,
+  "apparent_temperature_c": 5.4,
+  "humidity_pct": 88,
+  "precipitation_mm": 6.3,
+  "cloud_cover_pct": 92,
+  "wind_speed_kmh": 7.1,
+  "wind_direction_deg": 41,
+  "surface_pressure_hpa": 1012.6,
+  "pressure_msl_hpa": 1016.8,
+  "uv_index_max": 0.2,
+  "weather_code": 51,
+  "observed_at": "2026-12-08T13:45"
+}

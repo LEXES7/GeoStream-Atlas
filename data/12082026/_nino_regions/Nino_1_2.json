@@ -1,0 +1,13 @@
+{
+  "date": "12082026",
+  "iso_date": "2026-12-08",
+  "name": "Nino_1_2",
+  "region": "Pacific Ocean",
+  "latitude": -5.0,
+  "longitude": -90.0,
+  "sea_surface_temperature_c": 28.6,
+  "sst_max_c": 28.8,
+  "sst_min_c": 28.4,
+  "wave_height_m": 1.56,
+  "observed_at": "2026-12-07T22:45"
+}
