@@ -1,0 +1,22 @@
+{
+  "date": "12102026",
+  "iso_date": "2026-12-10",
+  "country": "Indonesia",
+  "city": "Jakarta",
+  "latitude": -6.2088,
+  "longitude": 106.8456,
+  "temperature_c": 30.0,
+  "temperature_max_c": 33.1,
+  "temperature_min_c": 25.2,
+  "apparent_temperature_c": 35.5,
+  "humidity_pct": 75,
+  "precipitation_mm": 7.1,
+  "cloud_cover_pct": 93,
+  "wind_speed_kmh": 8.3,
+  "wind_direction_deg": 57,
+  "surface_pressure_hpa": 1006.8,
+  "pressure_msl_hpa": 1008.2,
+  "uv_index_max": 8.5,
+  "weather_code": 80,
+  "observed_at": "2026-12-10T14:15"
+}

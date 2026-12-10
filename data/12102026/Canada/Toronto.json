@@ -1,0 +1,22 @@
+{
+  "date": "12102026",
+  "iso_date": "2026-12-10",
+  "country": "Canada",
+  "city": "Toronto",
+  "latitude": 43.6532,
+  "longitude": -79.3832,
+  "temperature_c": 2.4,
+  "temperature_max_c": 6.6,
+  "temperature_min_c": -0.1,
+  "apparent_temperature_c": -0.7,
+  "humidity_pct": 81,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 18,
+  "wind_speed_kmh": 6.1,
+  "wind_direction_deg": 163,
+  "surface_pressure_hpa": 1001.1,
+  "pressure_msl_hpa": 1013.4,
+  "uv_index_max": 1.9,
+  "weather_code": 0,
+  "observed_at": "2026-12-10T02:15"
+}

@@ -1,0 +1,22 @@
+{
+  "date": "12102026",
+  "iso_date": "2026-12-10",
+  "country": "Sri Lanka",
+  "city": "Colombo",
+  "latitude": 6.9271,
+  "longitude": 79.8612,
+  "temperature_c": 29.3,
+  "temperature_max_c": 29.8,
+  "temperature_min_c": 23.8,
+  "apparent_temperature_c": 33.0,
+  "humidity_pct": 71,
+  "precipitation_mm": 6.8,
+  "cloud_cover_pct": 94,
+  "wind_speed_kmh": 13.8,
+  "wind_direction_deg": 26,
+  "surface_pressure_hpa": 1009.2,
+  "pressure_msl_hpa": 1010.2,
+  "uv_index_max": 7.25,
+  "weather_code": 53,
+  "observed_at": "2026-12-10T12:45"
+}

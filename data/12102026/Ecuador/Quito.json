@@ -1,0 +1,22 @@
+{
+  "date": "12102026",
+  "iso_date": "2026-12-10",
+  "country": "Ecuador",
+  "city": "Quito",
+  "latitude": -0.1807,
+  "longitude": -78.4678,
+  "temperature_c": 10.7,
+  "temperature_max_c": 17.4,
+  "temperature_min_c": 10.0,
+  "apparent_temperature_c": 10.3,
+  "humidity_pct": 93,
+  "precipitation_mm": 37.5,
+  "cloud_cover_pct": 99,
+  "wind_speed_kmh": 1.8,
+  "wind_direction_deg": 281,
+  "surface_pressure_hpa": 722.5,
+  "pressure_msl_hpa": 1015.3,
+  "uv_index_max": 8.7,
+  "weather_code": 45,
+  "observed_at": "2026-12-10T02:15"
+}

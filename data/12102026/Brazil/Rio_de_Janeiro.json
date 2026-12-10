@@ -1,0 +1,22 @@
+{
+  "date": "12102026",
+  "iso_date": "2026-12-10",
+  "country": "Brazil",
+  "city": "Rio de Janeiro",
+  "latitude": -22.9068,
+  "longitude": -43.1729,
+  "temperature_c": 23.1,
+  "temperature_max_c": 29.3,
+  "temperature_min_c": 22.5,
+  "apparent_temperature_c": 27.3,
+  "humidity_pct": 96,
+  "precipitation_mm": 2.5,
+  "cloud_cover_pct": 99,
+  "wind_speed_kmh": 6.9,
+  "wind_direction_deg": 14,
+  "surface_pressure_hpa": 1010.2,
+  "pressure_msl_hpa": 1011.6,
+  "uv_index_max": 6.65,
+  "weather_code": 3,
+  "observed_at": "2026-12-10T04:15"
+}
