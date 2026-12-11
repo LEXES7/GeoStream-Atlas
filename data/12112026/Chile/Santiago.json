@@ -1,0 +1,22 @@
+{
+  "date": "12112026",
+  "iso_date": "2026-12-11",
+  "country": "Chile",
+  "city": "Santiago",
+  "latitude": -33.4489,
+  "longitude": -70.6693,
+  "temperature_c": 19.5,
+  "temperature_max_c": 22.6,
+  "temperature_min_c": 14.9,
+  "apparent_temperature_c": 19.2,
+  "humidity_pct": 55,
+  "precipitation_mm": 0.9,
+  "cloud_cover_pct": 100,
+  "wind_speed_kmh": 2.1,
+  "wind_direction_deg": 20,
+  "surface_pressure_hpa": 950.2,
+  "pressure_msl_hpa": 1011.4,
+  "uv_index_max": 7.1,
+  "weather_code": 3,
+  "observed_at": "2026-12-10T22:00"
+}

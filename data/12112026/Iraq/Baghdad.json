@@ -1,0 +1,22 @@
+{
+  "date": "12112026",
+  "iso_date": "2026-12-11",
+  "country": "Iraq",
+  "city": "Baghdad",
+  "latitude": 33.3152,
+  "longitude": 44.3661,
+  "temperature_c": 5.4,
+  "temperature_max_c": 16.2,
+  "temperature_min_c": 4.9,
+  "apparent_temperature_c": 2.7,
+  "humidity_pct": 62,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 27,
+  "wind_speed_kmh": 3.1,
+  "wind_direction_deg": 54,
+  "surface_pressure_hpa": 1022.5,
+  "pressure_msl_hpa": 1026.9,
+  "uv_index_max": 3.3,
+  "weather_code": 1,
+  "observed_at": "2026-12-11T04:00"
+}
