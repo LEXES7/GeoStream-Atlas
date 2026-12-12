@@ -1,0 +1,22 @@
+{
+  "date": "12122026",
+  "iso_date": "2026-12-12",
+  "country": "Venezuela",
+  "city": "Caracas",
+  "latitude": 10.4806,
+  "longitude": -66.9036,
+  "temperature_c": 19.9,
+  "temperature_max_c": 28.0,
+  "temperature_min_c": 19.1,
+  "apparent_temperature_c": 22.4,
+  "humidity_pct": 95,
+  "precipitation_mm": 0.9,
+  "cloud_cover_pct": 99,
+  "wind_speed_kmh": 6.2,
+  "wind_direction_deg": 206,
+  "surface_pressure_hpa": 916.6,
+  "pressure_msl_hpa": 1014.8,
+  "uv_index_max": 7.1,
+  "weather_code": 45,
+  "observed_at": "2026-12-12T05:00"
+}

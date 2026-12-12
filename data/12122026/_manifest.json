@@ -1,0 +1,13 @@
+{
+  "date": "12122026",
+  "iso_date": "2026-12-12",
+  "slot": "2026-12-12T09:00",
+  "started_utc": "2026-12-12T09:12:15.909669+00:00",
+  "finished_utc": "2026-12-12T09:12:16.814248+00:00",
+  "cities_requested": 74,
+  "cities_ok": 74,
+  "nino_requested": 4,
+  "nino_ok": 4,
+  "quality_passed": true,
+  "errors": []
+}

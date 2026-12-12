@@ -1,0 +1,22 @@
+{
+  "date": "12122026",
+  "iso_date": "2026-12-12",
+  "country": "Russia",
+  "city": "Moscow",
+  "latitude": 55.7558,
+  "longitude": 37.6173,
+  "temperature_c": -6.4,
+  "temperature_max_c": -5.9,
+  "temperature_min_c": -9.6,
+  "apparent_temperature_c": -11.3,
+  "humidity_pct": 87,
+  "precipitation_mm": 2.5,
+  "cloud_cover_pct": 100,
+  "wind_speed_kmh": 12.7,
+  "wind_direction_deg": 125,
+  "surface_pressure_hpa": 995.6,
+  "pressure_msl_hpa": 1013.6,
+  "uv_index_max": 0.65,
+  "weather_code": 71,
+  "observed_at": "2026-12-12T12:00"
+}

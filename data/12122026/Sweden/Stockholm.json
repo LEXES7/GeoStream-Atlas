@@ -1,0 +1,22 @@
+{
+  "date": "12122026",
+  "iso_date": "2026-12-12",
+  "country": "Sweden",
+  "city": "Stockholm",
+  "latitude": 59.3293,
+  "longitude": 18.0686,
+  "temperature_c": -1.3,
+  "temperature_max_c": -0.2,
+  "temperature_min_c": -1.8,
+  "apparent_temperature_c": -6.5,
+  "humidity_pct": 86,
+  "precipitation_mm": 1.4,
+  "cloud_cover_pct": 94,
+  "wind_speed_kmh": 17.6,
+  "wind_direction_deg": 333,
+  "surface_pressure_hpa": 1003.6,
+  "pressure_msl_hpa": 1006.6,
+  "uv_index_max": 0.4,
+  "weather_code": 71,
+  "observed_at": "2026-12-12T10:00"
+}
