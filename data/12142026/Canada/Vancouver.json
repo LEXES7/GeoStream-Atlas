@@ -1,0 +1,22 @@
+{
+  "date": "12142026",
+  "iso_date": "2026-12-14",
+  "country": "Canada",
+  "city": "Vancouver",
+  "latitude": 49.2827,
+  "longitude": -123.1207,
+  "temperature_c": 4.4,
+  "temperature_max_c": 5.6,
+  "temperature_min_c": 2.6,
+  "apparent_temperature_c": 1.4,
+  "humidity_pct": 92,
+  "precipitation_mm": 9.2,
+  "cloud_cover_pct": 100,
+  "wind_speed_kmh": 9.7,
+  "wind_direction_deg": 78,
+  "surface_pressure_hpa": 1017.2,
+  "pressure_msl_hpa": 1022.2,
+  "uv_index_max": 0.5,
+  "weather_code": 51,
+  "observed_at": "2026-12-13T23:00"
+}

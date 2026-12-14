@@ -1,0 +1,22 @@
+{
+  "date": "12142026",
+  "iso_date": "2026-12-14",
+  "country": "United States",
+  "city": "New York",
+  "latitude": 40.7128,
+  "longitude": -74.006,
+  "temperature_c": 7.7,
+  "temperature_max_c": 16.8,
+  "temperature_min_c": 7.5,
+  "apparent_temperature_c": 5.4,
+  "humidity_pct": 78,
+  "precipitation_mm": 17.25,
+  "cloud_cover_pct": 100,
+  "wind_speed_kmh": 6.4,
+  "wind_direction_deg": 121,
+  "surface_pressure_hpa": 1022.8,
+  "pressure_msl_hpa": 1026.8,
+  "uv_index_max": 1.6,
+  "weather_code": 3,
+  "observed_at": "2026-12-14T01:00"
+}

@@ -1,0 +1,22 @@
+{
+  "date": "12142026",
+  "iso_date": "2026-12-14",
+  "country": "Iran",
+  "city": "Tehran",
+  "latitude": 35.6892,
+  "longitude": 51.389,
+  "temperature_c": 6.3,
+  "temperature_max_c": 10.8,
+  "temperature_min_c": 3.5,
+  "apparent_temperature_c": 3.5,
+  "humidity_pct": 50,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 71,
+  "wind_speed_kmh": 1.6,
+  "wind_direction_deg": 63,
+  "surface_pressure_hpa": 885.9,
+  "pressure_msl_hpa": 1020.5,
+  "uv_index_max": 3.4,
+  "weather_code": 2,
+  "observed_at": "2026-12-14T09:30"
+}

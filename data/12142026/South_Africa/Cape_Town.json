@@ -1,0 +1,22 @@
+{
+  "date": "12142026",
+  "iso_date": "2026-12-14",
+  "country": "South Africa",
+  "city": "Cape Town",
+  "latitude": -33.9249,
+  "longitude": 18.4241,
+  "temperature_c": 21.7,
+  "temperature_max_c": 29.1,
+  "temperature_min_c": 13.8,
+  "apparent_temperature_c": 20.9,
+  "humidity_pct": 44,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 1,
+  "wind_speed_kmh": 3.8,
+  "wind_direction_deg": 71,
+  "surface_pressure_hpa": 1012.5,
+  "pressure_msl_hpa": 1014.5,
+  "uv_index_max": 9.55,
+  "weather_code": 0,
+  "observed_at": "2026-12-14T08:00"
+}

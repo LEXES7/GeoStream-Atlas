@@ -1,0 +1,22 @@
+{
+  "date": "12142026",
+  "iso_date": "2026-12-14",
+  "country": "Portugal",
+  "city": "Lisbon",
+  "latitude": 38.7223,
+  "longitude": -9.1393,
+  "temperature_c": 7.6,
+  "temperature_max_c": 15.0,
+  "temperature_min_c": 7.3,
+  "apparent_temperature_c": 6.0,
+  "humidity_pct": 92,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 0,
+  "wind_speed_kmh": 4.5,
+  "wind_direction_deg": 14,
+  "surface_pressure_hpa": 1020.2,
+  "pressure_msl_hpa": 1028.4,
+  "uv_index_max": 2.85,
+  "weather_code": 0,
+  "observed_at": "2026-12-14T06:00"
+}
