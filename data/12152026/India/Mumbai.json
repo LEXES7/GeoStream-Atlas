@@ -1,0 +1,22 @@
+{
+  "date": "12152026",
+  "iso_date": "2026-12-15",
+  "country": "India",
+  "city": "Mumbai",
+  "latitude": 19.076,
+  "longitude": 72.8777,
+  "temperature_c": 26.0,
+  "temperature_max_c": 31.9,
+  "temperature_min_c": 19.5,
+  "apparent_temperature_c": 26.0,
+  "humidity_pct": 44,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 0,
+  "wind_speed_kmh": 5.7,
+  "wind_direction_deg": 81,
+  "surface_pressure_hpa": 1013.9,
+  "pressure_msl_hpa": 1014.6,
+  "uv_index_max": 6.1,
+  "weather_code": 0,
+  "observed_at": "2026-12-15T10:00"
+}

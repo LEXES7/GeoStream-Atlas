@@ -1,0 +1,22 @@
+{
+  "date": "12152026",
+  "iso_date": "2026-12-15",
+  "country": "Spain",
+  "city": "Madrid",
+  "latitude": 40.4168,
+  "longitude": -3.7038,
+  "temperature_c": -1.0,
+  "temperature_max_c": 11.6,
+  "temperature_min_c": -2.1,
+  "apparent_temperature_c": -3.8,
+  "humidity_pct": 94,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 30,
+  "wind_speed_kmh": 2.9,
+  "wind_direction_deg": 330,
+  "surface_pressure_hpa": 950.7,
+  "pressure_msl_hpa": 1032.9,
+  "uv_index_max": 2.5,
+  "weather_code": 1,
+  "observed_at": "2026-12-15T05:30"
+}

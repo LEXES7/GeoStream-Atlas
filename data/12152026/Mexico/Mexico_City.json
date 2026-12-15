@@ -1,0 +1,22 @@
+{
+  "date": "12152026",
+  "iso_date": "2026-12-15",
+  "country": "Mexico",
+  "city": "Mexico City",
+  "latitude": 19.4326,
+  "longitude": -99.1332,
+  "temperature_c": 17.0,
+  "temperature_max_c": 22.3,
+  "temperature_min_c": 10.9,
+  "apparent_temperature_c": 16.0,
+  "humidity_pct": 57,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 88,
+  "wind_speed_kmh": 3.8,
+  "wind_direction_deg": 115,
+  "surface_pressure_hpa": 784.2,
+  "pressure_msl_hpa": 1013.2,
+  "uv_index_max": 6.75,
+  "weather_code": 3,
+  "observed_at": "2026-12-14T22:30"
+}

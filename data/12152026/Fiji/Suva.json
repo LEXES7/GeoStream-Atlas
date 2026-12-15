@@ -1,0 +1,22 @@
+{
+  "date": "12152026",
+  "iso_date": "2026-12-15",
+  "country": "Fiji",
+  "city": "Suva",
+  "latitude": -18.1248,
+  "longitude": 178.4501,
+  "temperature_c": 26.6,
+  "temperature_max_c": 28.6,
+  "temperature_min_c": 23.2,
+  "apparent_temperature_c": 27.9,
+  "humidity_pct": 68,
+  "precipitation_mm": 3.4,
+  "cloud_cover_pct": 98,
+  "wind_speed_kmh": 17.7,
+  "wind_direction_deg": 94,
+  "surface_pressure_hpa": 1007.9,
+  "pressure_msl_hpa": 1011.7,
+  "uv_index_max": 9.15,
+  "weather_code": 51,
+  "observed_at": "2026-12-15T16:30"
+}

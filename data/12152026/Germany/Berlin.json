@@ -1,0 +1,22 @@
+{
+  "date": "12152026",
+  "iso_date": "2026-12-15",
+  "country": "Germany",
+  "city": "Berlin",
+  "latitude": 52.52,
+  "longitude": 13.405,
+  "temperature_c": 4.4,
+  "temperature_max_c": 10.3,
+  "temperature_min_c": 1.6,
+  "apparent_temperature_c": 2.2,
+  "humidity_pct": 99,
+  "precipitation_mm": 6.0,
+  "cloud_cover_pct": 100,
+  "wind_speed_kmh": 5.6,
+  "wind_direction_deg": 220,
+  "surface_pressure_hpa": 1015.5,
+  "pressure_msl_hpa": 1020.1,
+  "uv_index_max": 0.1,
+  "weather_code": 61,
+  "observed_at": "2026-12-15T05:30"
+}

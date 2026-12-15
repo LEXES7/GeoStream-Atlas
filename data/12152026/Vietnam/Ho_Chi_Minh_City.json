@@ -1,0 +1,22 @@
+{
+  "date": "12152026",
+  "iso_date": "2026-12-15",
+  "country": "Vietnam",
+  "city": "Ho Chi Minh City",
+  "latitude": 10.8231,
+  "longitude": 106.6297,
+  "temperature_c": 33.9,
+  "temperature_max_c": 34.9,
+  "temperature_min_c": 25.9,
+  "apparent_temperature_c": 39.1,
+  "humidity_pct": 48,
+  "precipitation_mm": 0.3,
+  "cloud_cover_pct": 98,
+  "wind_speed_kmh": 7.2,
+  "wind_direction_deg": 51,
+  "surface_pressure_hpa": 1011.0,
+  "pressure_msl_hpa": 1011.7,
+  "uv_index_max": 7.35,
+  "weather_code": 3,
+  "observed_at": "2026-12-15T11:30"
+}

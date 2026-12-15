@@ -1,0 +1,22 @@
+{
+  "date": "12152026",
+  "iso_date": "2026-12-15",
+  "country": "Nepal",
+  "city": "Kathmandu",
+  "latitude": 27.7172,
+  "longitude": 85.324,
+  "temperature_c": 12.9,
+  "temperature_max_c": 15.3,
+  "temperature_min_c": 5.8,
+  "apparent_temperature_c": 9.7,
+  "humidity_pct": 31,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 0,
+  "wind_speed_kmh": 3.9,
+  "wind_direction_deg": 13,
+  "surface_pressure_hpa": 872.5,
+  "pressure_msl_hpa": 1016.9,
+  "uv_index_max": 4.9,
+  "weather_code": 0,
+  "observed_at": "2026-12-15T10:15"
+}

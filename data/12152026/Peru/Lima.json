@@ -1,0 +1,22 @@
+{
+  "date": "12152026",
+  "iso_date": "2026-12-15",
+  "country": "Peru",
+  "city": "Lima",
+  "latitude": -12.0464,
+  "longitude": -77.0428,
+  "temperature_c": 25.4,
+  "temperature_max_c": 28.6,
+  "temperature_min_c": 24.5,
+  "apparent_temperature_c": 28.1,
+  "humidity_pct": 78,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 47,
+  "wind_speed_kmh": 11.9,
+  "wind_direction_deg": 146,
+  "surface_pressure_hpa": 992.3,
+  "pressure_msl_hpa": 1008.2,
+  "uv_index_max": 9.45,
+  "weather_code": 1,
+  "observed_at": "2026-12-14T23:30"
+}

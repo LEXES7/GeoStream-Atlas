@@ -1,0 +1,22 @@
+{
+  "date": "12152026",
+  "iso_date": "2026-12-15",
+  "country": "Pakistan",
+  "city": "Karachi",
+  "latitude": 24.8607,
+  "longitude": 67.0011,
+  "temperature_c": 20.6,
+  "temperature_max_c": 25.7,
+  "temperature_min_c": 15.1,
+  "apparent_temperature_c": 18.3,
+  "humidity_pct": 29,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 2,
+  "wind_speed_kmh": 3.7,
+  "wind_direction_deg": 61,
+  "surface_pressure_hpa": 1017.6,
+  "pressure_msl_hpa": 1018.4,
+  "uv_index_max": 4.8,
+  "weather_code": 0,
+  "observed_at": "2026-12-15T09:30"
+}

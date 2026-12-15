@@ -1,0 +1,22 @@
+{
+  "date": "12152026",
+  "iso_date": "2026-12-15",
+  "country": "Singapore",
+  "city": "Singapore",
+  "latitude": 1.3521,
+  "longitude": 103.8198,
+  "temperature_c": 31.2,
+  "temperature_max_c": 31.7,
+  "temperature_min_c": 24.8,
+  "apparent_temperature_c": 37.9,
+  "humidity_pct": 71,
+  "precipitation_mm": 9.5,
+  "cloud_cover_pct": 99,
+  "wind_speed_kmh": 10.4,
+  "wind_direction_deg": 37,
+  "surface_pressure_hpa": 1005.3,
+  "pressure_msl_hpa": 1010.5,
+  "uv_index_max": 6.85,
+  "weather_code": 51,
+  "observed_at": "2026-12-15T12:30"
+}

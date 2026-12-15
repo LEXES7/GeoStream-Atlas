@@ -1,0 +1,22 @@
+{
+  "date": "12152026",
+  "iso_date": "2026-12-15",
+  "country": "Brazil",
+  "city": "Sao Paulo",
+  "latitude": -23.5505,
+  "longitude": -46.6333,
+  "temperature_c": 24.3,
+  "temperature_max_c": 32.6,
+  "temperature_min_c": 23.1,
+  "apparent_temperature_c": 28.1,
+  "humidity_pct": 85,
+  "precipitation_mm": 2.7,
+  "cloud_cover_pct": 90,
+  "wind_speed_kmh": 5.9,
+  "wind_direction_deg": 348,
+  "surface_pressure_hpa": 928.3,
+  "pressure_msl_hpa": 1012.0,
+  "uv_index_max": 8.75,
+  "weather_code": 3,
+  "observed_at": "2026-12-15T01:30"
+}

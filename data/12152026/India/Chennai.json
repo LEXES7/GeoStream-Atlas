@@ -1,0 +1,22 @@
+{
+  "date": "12152026",
+  "iso_date": "2026-12-15",
+  "country": "India",
+  "city": "Chennai",
+  "latitude": 13.0827,
+  "longitude": 80.2707,
+  "temperature_c": 28.9,
+  "temperature_max_c": 29.8,
+  "temperature_min_c": 25.2,
+  "apparent_temperature_c": 33.2,
+  "humidity_pct": 69,
+  "precipitation_mm": 2.5,
+  "cloud_cover_pct": 82,
+  "wind_speed_kmh": 7.5,
+  "wind_direction_deg": 69,
+  "surface_pressure_hpa": 1014.0,
+  "pressure_msl_hpa": 1015.4,
+  "uv_index_max": 6.6,
+  "weather_code": 51,
+  "observed_at": "2026-12-15T10:00"
+}
