@@ -1,0 +1,22 @@
+{
+  "date": "12162026",
+  "iso_date": "2026-12-16",
+  "country": "Turkey",
+  "city": "Istanbul",
+  "latitude": 41.0082,
+  "longitude": 28.9784,
+  "temperature_c": 4.6,
+  "temperature_max_c": 6.1,
+  "temperature_min_c": 0.7,
+  "apparent_temperature_c": -0.8,
+  "humidity_pct": 71,
+  "precipitation_mm": 0.7,
+  "cloud_cover_pct": 74,
+  "wind_speed_kmh": 22.4,
+  "wind_direction_deg": 26,
+  "surface_pressure_hpa": 1025.4,
+  "pressure_msl_hpa": 1029.9,
+  "uv_index_max": 2.2,
+  "weather_code": 2,
+  "observed_at": "2026-12-16T04:45"
+}
