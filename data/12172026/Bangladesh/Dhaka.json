@@ -1,0 +1,22 @@
+{
+  "date": "12172026",
+  "iso_date": "2026-12-17",
+  "country": "Bangladesh",
+  "city": "Dhaka",
+  "latitude": 23.8103,
+  "longitude": 90.4125,
+  "temperature_c": 19.8,
+  "temperature_max_c": 21.6,
+  "temperature_min_c": 12.6,
+  "apparent_temperature_c": 20.5,
+  "humidity_pct": 67,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 0,
+  "wind_speed_kmh": 5.1,
+  "wind_direction_deg": 318,
+  "surface_pressure_hpa": 1014.5,
+  "pressure_msl_hpa": 1016.7,
+  "uv_index_max": 5.25,
+  "weather_code": 0,
+  "observed_at": "2026-12-17T10:45"
+}
