@@ -1,0 +1,22 @@
+{
+  "date": "12182026",
+  "iso_date": "2026-12-18",
+  "country": "Papua New Guinea",
+  "city": "Port Moresby",
+  "latitude": -9.4438,
+  "longitude": 147.1803,
+  "temperature_c": 31.6,
+  "temperature_max_c": 32.4,
+  "temperature_min_c": 25.6,
+  "apparent_temperature_c": 36.8,
+  "humidity_pct": 62,
+  "precipitation_mm": 0.9,
+  "cloud_cover_pct": 97,
+  "wind_speed_kmh": 13.0,
+  "wind_direction_deg": 237,
+  "surface_pressure_hpa": 998.3,
+  "pressure_msl_hpa": 1006.8,
+  "uv_index_max": 9.15,
+  "weather_code": 51,
+  "observed_at": "2026-12-18T14:00"
+}
