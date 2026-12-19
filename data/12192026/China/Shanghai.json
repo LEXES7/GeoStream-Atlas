@@ -1,0 +1,22 @@
+{
+  "date": "12192026",
+  "iso_date": "2026-12-19",
+  "country": "China",
+  "city": "Shanghai",
+  "latitude": 31.2304,
+  "longitude": 121.4737,
+  "temperature_c": 6.5,
+  "temperature_max_c": 7.9,
+  "temperature_min_c": 4.2,
+  "apparent_temperature_c": 2.4,
+  "humidity_pct": 84,
+  "precipitation_mm": 13.1,
+  "cloud_cover_pct": 100,
+  "wind_speed_kmh": 18.6,
+  "wind_direction_deg": 6,
+  "surface_pressure_hpa": 1029.3,
+  "pressure_msl_hpa": 1029.9,
+  "uv_index_max": 0.4,
+  "weather_code": 53,
+  "observed_at": "2026-12-19T12:00"
+}
