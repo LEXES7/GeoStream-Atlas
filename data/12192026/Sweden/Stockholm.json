@@ -7,16 +7,16 @@
   "longitude": 18.0686,
   "temperature_c": 4.0,
   "temperature_max_c": 5.4,
-  "temperature_min_c": 3.3,
-  "apparent_temperature_c": 0.9,
-  "humidity_pct": 93,
-  "precipitation_mm": 2.3,
+  "temperature_min_c": 3.8,
+  "apparent_temperature_c": 1.5,
+  "humidity_pct": 96,
+  "precipitation_mm": 2.2,
   "cloud_cover_pct": 100,
-  "wind_speed_kmh": 10.1,
-  "wind_direction_deg": 93,
+  "wind_speed_kmh": 6.5,
+  "wind_direction_deg": 8,
   "surface_pressure_hpa": 998.5,
   "pressure_msl_hpa": 1001.5,
   "uv_index_max": 0.1,
   "weather_code": 51,
-  "observed_at": "2026-12-19T17:30"
+  "observed_at": "2026-12-19T21:45"
 }
