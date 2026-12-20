@@ -1,0 +1,22 @@
+{
+  "date": "12202026",
+  "iso_date": "2026-12-20",
+  "country": "China",
+  "city": "Hong Kong",
+  "latitude": 22.3193,
+  "longitude": 114.1694,
+  "temperature_c": 7.6,
+  "temperature_max_c": 13.9,
+  "temperature_min_c": 7.3,
+  "apparent_temperature_c": 2.6,
+  "humidity_pct": 67,
+  "precipitation_mm": 0.1,
+  "cloud_cover_pct": 90,
+  "wind_speed_kmh": 22.4,
+  "wind_direction_deg": 5,
+  "surface_pressure_hpa": 1022.6,
+  "pressure_msl_hpa": 1025.2,
+  "uv_index_max": 5.55,
+  "weather_code": 3,
+  "observed_at": "2026-12-20T08:30"
+}
