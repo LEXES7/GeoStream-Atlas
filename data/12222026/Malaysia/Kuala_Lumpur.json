@@ -1,0 +1,22 @@
+{
+  "date": "12222026",
+  "iso_date": "2026-12-22",
+  "country": "Malaysia",
+  "city": "Kuala Lumpur",
+  "latitude": 3.139,
+  "longitude": 101.6869,
+  "temperature_c": 28.5,
+  "temperature_max_c": 29.8,
+  "temperature_min_c": 24.1,
+  "apparent_temperature_c": 34.5,
+  "humidity_pct": 80,
+  "precipitation_mm": 14.0,
+  "cloud_cover_pct": 61,
+  "wind_speed_kmh": 7.8,
+  "wind_direction_deg": 58,
+  "surface_pressure_hpa": 1003.6,
+  "pressure_msl_hpa": 1009.9,
+  "uv_index_max": 7.3,
+  "weather_code": 80,
+  "observed_at": "2026-12-22T13:45"
+}

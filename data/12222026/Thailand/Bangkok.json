@@ -1,0 +1,22 @@
+{
+  "date": "12222026",
+  "iso_date": "2026-12-22",
+  "country": "Thailand",
+  "city": "Bangkok",
+  "latitude": 13.7563,
+  "longitude": 100.5018,
+  "temperature_c": 29.3,
+  "temperature_max_c": 30.3,
+  "temperature_min_c": 21.8,
+  "apparent_temperature_c": 33.4,
+  "humidity_pct": 53,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 86,
+  "wind_speed_kmh": 4.7,
+  "wind_direction_deg": 342,
+  "surface_pressure_hpa": 1013.2,
+  "pressure_msl_hpa": 1013.7,
+  "uv_index_max": 6.95,
+  "weather_code": 3,
+  "observed_at": "2026-12-22T12:45"
+}
