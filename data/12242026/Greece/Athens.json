@@ -1,0 +1,22 @@
+{
+  "date": "12242026",
+  "iso_date": "2026-12-24",
+  "country": "Greece",
+  "city": "Athens",
+  "latitude": 37.9838,
+  "longitude": 23.7275,
+  "temperature_c": 12.1,
+  "temperature_max_c": 13.9,
+  "temperature_min_c": 10.7,
+  "apparent_temperature_c": 11.6,
+  "humidity_pct": 90,
+  "precipitation_mm": 11.0,
+  "cloud_cover_pct": 100,
+  "wind_speed_kmh": 4.7,
+  "wind_direction_deg": 58,
+  "surface_pressure_hpa": 1003.4,
+  "pressure_msl_hpa": 1014.5,
+  "uv_index_max": 1.25,
+  "weather_code": 61,
+  "observed_at": "2026-12-24T07:00"
+}

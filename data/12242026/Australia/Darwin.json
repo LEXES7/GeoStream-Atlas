@@ -1,0 +1,22 @@
+{
+  "date": "12242026",
+  "iso_date": "2026-12-24",
+  "country": "Australia",
+  "city": "Darwin",
+  "latitude": -12.4634,
+  "longitude": 130.8456,
+  "temperature_c": 28.4,
+  "temperature_max_c": 32.3,
+  "temperature_min_c": 27.4,
+  "apparent_temperature_c": 34.5,
+  "humidity_pct": 86,
+  "precipitation_mm": 4.6,
+  "cloud_cover_pct": 52,
+  "wind_speed_kmh": 8.2,
+  "wind_direction_deg": 221,
+  "surface_pressure_hpa": 1004.5,
+  "pressure_msl_hpa": 1008.1,
+  "uv_index_max": 3.1,
+  "weather_code": 80,
+  "observed_at": "2026-12-24T14:30"
+}

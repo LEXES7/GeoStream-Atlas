@@ -1,0 +1,22 @@
+{
+  "date": "12242026",
+  "iso_date": "2026-12-24",
+  "country": "Norway",
+  "city": "Oslo",
+  "latitude": 59.9139,
+  "longitude": 10.7522,
+  "temperature_c": 4.6,
+  "temperature_max_c": 5.0,
+  "temperature_min_c": 3.6,
+  "apparent_temperature_c": 1.9,
+  "humidity_pct": 93,
+  "precipitation_mm": 4.5,
+  "cloud_cover_pct": 100,
+  "wind_speed_kmh": 7.9,
+  "wind_direction_deg": 40,
+  "surface_pressure_hpa": 1000.6,
+  "pressure_msl_hpa": 1003.2,
+  "uv_index_max": 0.05,
+  "weather_code": 53,
+  "observed_at": "2026-12-24T06:00"
+}
