@@ -1035,6 +1035,10 @@
     {
       "date": "2026-12-24",
       "value": 0.9
+    },
+    {
+      "date": "2026-12-25",
+      "value": 0.8
     }
   ],
   "rolling": [
@@ -2073,24 +2077,28 @@
     {
       "date": "2026-12-24",
       "value": 1.04
+    },
+    {
+      "date": "2026-12-25",
+      "value": 1.027
     }
   ],
   "projection": [
     {
-      "date": "2026-12-31",
-      "value": 1.018
+      "date": "2027-01-01",
+      "value": 1.003
     },
     {
-      "date": "2027-01-07",
-      "value": 1.006
+      "date": "2027-01-08",
+      "value": 0.989
     },
     {
-      "date": "2027-01-14",
-      "value": 1.001
+      "date": "2027-01-15",
+      "value": 0.983
     },
     {
-      "date": "2027-01-21",
-      "value": 1.0
+      "date": "2027-01-22",
+      "value": 0.982
     }
   ],
   "note": "Rolling 30-day Nino 3.4 anomaly with a damped short-term trend. Indicative signal, not a dynamical forecast."
