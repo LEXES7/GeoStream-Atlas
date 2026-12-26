@@ -1,0 +1,22 @@
+{
+  "date": "12262026",
+  "iso_date": "2026-12-26",
+  "country": "India",
+  "city": "Delhi",
+  "latitude": 28.6139,
+  "longitude": 77.209,
+  "temperature_c": 19.6,
+  "temperature_max_c": 24.4,
+  "temperature_min_c": 15.9,
+  "apparent_temperature_c": 20.4,
+  "humidity_pct": 81,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 62,
+  "wind_speed_kmh": 9.8,
+  "wind_direction_deg": 128,
+  "surface_pressure_hpa": 993.2,
+  "pressure_msl_hpa": 1018.3,
+  "uv_index_max": 3.65,
+  "weather_code": 2,
+  "observed_at": "2026-12-26T10:15"
+}
