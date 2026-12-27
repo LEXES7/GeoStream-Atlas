@@ -1,0 +1,22 @@
+{
+  "date": "12272026",
+  "iso_date": "2026-12-27",
+  "country": "Australia",
+  "city": "Sydney",
+  "latitude": -33.8688,
+  "longitude": 151.2093,
+  "temperature_c": 24.7,
+  "temperature_max_c": 25.2,
+  "temperature_min_c": 15.4,
+  "apparent_temperature_c": 27.3,
+  "humidity_pct": 71,
+  "precipitation_mm": 2.0,
+  "cloud_cover_pct": 22,
+  "wind_speed_kmh": 13.5,
+  "wind_direction_deg": 71,
+  "surface_pressure_hpa": 1002.4,
+  "pressure_msl_hpa": 1012.3,
+  "uv_index_max": 8.9,
+  "weather_code": 51,
+  "observed_at": "2026-12-27T15:30"
+}

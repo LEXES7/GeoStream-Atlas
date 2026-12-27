@@ -1,0 +1,22 @@
+{
+  "date": "12272026",
+  "iso_date": "2026-12-27",
+  "country": "Indonesia",
+  "city": "Surabaya",
+  "latitude": -7.2575,
+  "longitude": 112.7521,
+  "temperature_c": 32.2,
+  "temperature_max_c": 32.1,
+  "temperature_min_c": 24.5,
+  "apparent_temperature_c": 39.2,
+  "humidity_pct": 64,
+  "precipitation_mm": 19.0,
+  "cloud_cover_pct": 84,
+  "wind_speed_kmh": 3.7,
+  "wind_direction_deg": 281,
+  "surface_pressure_hpa": 1009.4,
+  "pressure_msl_hpa": 1010.3,
+  "uv_index_max": 8.15,
+  "weather_code": 3,
+  "observed_at": "2026-12-27T11:30"
+}

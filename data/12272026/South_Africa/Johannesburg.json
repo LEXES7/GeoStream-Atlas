@@ -1,0 +1,22 @@
+{
+  "date": "12272026",
+  "iso_date": "2026-12-27",
+  "country": "South Africa",
+  "city": "Johannesburg",
+  "latitude": -26.2041,
+  "longitude": 28.0473,
+  "temperature_c": 19.5,
+  "temperature_max_c": 27.3,
+  "temperature_min_c": 17.8,
+  "apparent_temperature_c": 19.7,
+  "humidity_pct": 67,
+  "precipitation_mm": 7.5,
+  "cloud_cover_pct": 86,
+  "wind_speed_kmh": 5.6,
+  "wind_direction_deg": 245,
+  "surface_pressure_hpa": 832.1,
+  "pressure_msl_hpa": 1016.7,
+  "uv_index_max": 8.95,
+  "weather_code": 3,
+  "observed_at": "2026-12-27T06:30"
+}

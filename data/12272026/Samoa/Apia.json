@@ -1,0 +1,22 @@
+{
+  "date": "12272026",
+  "iso_date": "2026-12-27",
+  "country": "Samoa",
+  "city": "Apia",
+  "latitude": -13.8333,
+  "longitude": -171.7667,
+  "temperature_c": 27.3,
+  "temperature_max_c": 29.3,
+  "temperature_min_c": 24.7,
+  "apparent_temperature_c": 31.4,
+  "humidity_pct": 80,
+  "precipitation_mm": 2.3,
+  "cloud_cover_pct": 85,
+  "wind_speed_kmh": 11.1,
+  "wind_direction_deg": 121,
+  "surface_pressure_hpa": 1009.9,
+  "pressure_msl_hpa": 1010.2,
+  "uv_index_max": 9.4,
+  "weather_code": 3,
+  "observed_at": "2026-12-27T17:30"
+}

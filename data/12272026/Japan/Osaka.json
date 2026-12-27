@@ -1,0 +1,22 @@
+{
+  "date": "12272026",
+  "iso_date": "2026-12-27",
+  "country": "Japan",
+  "city": "Osaka",
+  "latitude": 34.6937,
+  "longitude": 135.5023,
+  "temperature_c": 4.7,
+  "temperature_max_c": 4.9,
+  "temperature_min_c": 1.1,
+  "apparent_temperature_c": -0.1,
+  "humidity_pct": 47,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 9,
+  "wind_speed_kmh": 13.3,
+  "wind_direction_deg": 267,
+  "surface_pressure_hpa": 1019.4,
+  "pressure_msl_hpa": 1019.8,
+  "uv_index_max": 3.05,
+  "weather_code": 0,
+  "observed_at": "2026-12-27T13:30"
+}

@@ -1,0 +1,22 @@
+{
+  "date": "12272026",
+  "iso_date": "2026-12-27",
+  "country": "China",
+  "city": "Beijing",
+  "latitude": 39.9042,
+  "longitude": 116.4074,
+  "temperature_c": -2.5,
+  "temperature_max_c": -0.4,
+  "temperature_min_c": -11.1,
+  "apparent_temperature_c": -7.2,
+  "humidity_pct": 25,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 0,
+  "wind_speed_kmh": 5.8,
+  "wind_direction_deg": 216,
+  "surface_pressure_hpa": 1015.4,
+  "pressure_msl_hpa": 1021.4,
+  "uv_index_max": 2.45,
+  "weather_code": 0,
+  "observed_at": "2026-12-27T12:30"
+}

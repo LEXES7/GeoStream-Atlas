@@ -1,0 +1,22 @@
+{
+  "date": "12272026",
+  "iso_date": "2026-12-27",
+  "country": "Ghana",
+  "city": "Accra",
+  "latitude": 5.6037,
+  "longitude": -0.187,
+  "temperature_c": 27.7,
+  "temperature_max_c": 31.6,
+  "temperature_min_c": 26.9,
+  "apparent_temperature_c": 32.9,
+  "humidity_pct": 85,
+  "precipitation_mm": 2.9,
+  "cloud_cover_pct": 100,
+  "wind_speed_kmh": 9.9,
+  "wind_direction_deg": 271,
+  "surface_pressure_hpa": 1003.2,
+  "pressure_msl_hpa": 1009.6,
+  "uv_index_max": 7.9,
+  "weather_code": 3,
+  "observed_at": "2026-12-27T04:30"
+}
