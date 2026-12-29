@@ -1,0 +1,22 @@
+{
+  "date": "12292026",
+  "iso_date": "2026-12-29",
+  "country": "Morocco",
+  "city": "Casablanca",
+  "latitude": 33.5731,
+  "longitude": -7.5898,
+  "temperature_c": 9.9,
+  "temperature_max_c": 19.3,
+  "temperature_min_c": 9.5,
+  "apparent_temperature_c": 9.0,
+  "humidity_pct": 96,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 83,
+  "wind_speed_kmh": 5.2,
+  "wind_direction_deg": 164,
+  "surface_pressure_hpa": 1019.6,
+  "pressure_msl_hpa": 1025.0,
+  "uv_index_max": 3.45,
+  "weather_code": 45,
+  "observed_at": "2026-12-29T00:15"
+}
