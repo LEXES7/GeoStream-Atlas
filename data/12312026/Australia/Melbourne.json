@@ -1,0 +1,22 @@
+{
+  "date": "12312026",
+  "iso_date": "2026-12-31",
+  "country": "Australia",
+  "city": "Melbourne",
+  "latitude": -37.8136,
+  "longitude": 144.9631,
+  "temperature_c": 16.3,
+  "temperature_max_c": 17.1,
+  "temperature_min_c": 12.2,
+  "apparent_temperature_c": 14.6,
+  "humidity_pct": 56,
+  "precipitation_mm": 2.6,
+  "cloud_cover_pct": 67,
+  "wind_speed_kmh": 19.0,
+  "wind_direction_deg": 197,
+  "surface_pressure_hpa": 1012.4,
+  "pressure_msl_hpa": 1014.7,
+  "uv_index_max": 7.6,
+  "weather_code": 51,
+  "observed_at": "2026-12-31T13:00"
+}

@@ -1,0 +1,22 @@
+{
+  "date": "12312026",
+  "iso_date": "2026-12-31",
+  "country": "France",
+  "city": "Paris",
+  "latitude": 48.8566,
+  "longitude": 2.3522,
+  "temperature_c": 8.1,
+  "temperature_max_c": 8.6,
+  "temperature_min_c": 5.5,
+  "apparent_temperature_c": 4.8,
+  "humidity_pct": 81,
+  "precipitation_mm": 0.3,
+  "cloud_cover_pct": 100,
+  "wind_speed_kmh": 14.3,
+  "wind_direction_deg": 221,
+  "surface_pressure_hpa": 996.4,
+  "pressure_msl_hpa": 1000.8,
+  "uv_index_max": 1.15,
+  "weather_code": 3,
+  "observed_at": "2026-12-31T03:00"
+}

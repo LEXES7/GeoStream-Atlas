@@ -1,0 +1,22 @@
+{
+  "date": "12312026",
+  "iso_date": "2026-12-31",
+  "country": "Ecuador",
+  "city": "Guayaquil",
+  "latitude": -2.1894,
+  "longitude": -79.8891,
+  "temperature_c": 25.7,
+  "temperature_max_c": 32.1,
+  "temperature_min_c": 25.2,
+  "apparent_temperature_c": 32.1,
+  "humidity_pct": 96,
+  "precipitation_mm": 17.7,
+  "cloud_cover_pct": 100,
+  "wind_speed_kmh": 2.6,
+  "wind_direction_deg": 51,
+  "surface_pressure_hpa": 1008.1,
+  "pressure_msl_hpa": 1009.3,
+  "uv_index_max": 8.75,
+  "weather_code": 53,
+  "observed_at": "2026-12-30T21:00"
+}

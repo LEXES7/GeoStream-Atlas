@@ -1,0 +1,22 @@
+{
+  "date": "12312026",
+  "iso_date": "2026-12-31",
+  "country": "Japan",
+  "city": "Tokyo",
+  "latitude": 35.6762,
+  "longitude": 139.6503,
+  "temperature_c": 6.5,
+  "temperature_max_c": 8.3,
+  "temperature_min_c": 2.2,
+  "apparent_temperature_c": 3.8,
+  "humidity_pct": 62,
+  "precipitation_mm": 6.2,
+  "cloud_cover_pct": 15,
+  "wind_speed_kmh": 4.0,
+  "wind_direction_deg": 10,
+  "surface_pressure_hpa": 1013.1,
+  "pressure_msl_hpa": 1017.7,
+  "uv_index_max": 3.2,
+  "weather_code": 0,
+  "observed_at": "2026-12-31T11:00"
+}

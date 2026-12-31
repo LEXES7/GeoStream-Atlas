@@ -1,0 +1,22 @@
+{
+  "date": "12312026",
+  "iso_date": "2026-12-31",
+  "country": "Egypt",
+  "city": "Cairo",
+  "latitude": 30.0444,
+  "longitude": 31.2357,
+  "temperature_c": 10.5,
+  "temperature_max_c": 18.7,
+  "temperature_min_c": 10.1,
+  "apparent_temperature_c": 9.8,
+  "humidity_pct": 89,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 41,
+  "wind_speed_kmh": 2.7,
+  "wind_direction_deg": 337,
+  "surface_pressure_hpa": 1020.1,
+  "pressure_msl_hpa": 1022.8,
+  "uv_index_max": 3.7,
+  "weather_code": 1,
+  "observed_at": "2026-12-31T04:00"
+}

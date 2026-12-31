@@ -1,0 +1,22 @@
+{
+  "date": "12312026",
+  "iso_date": "2026-12-31",
+  "country": "United States",
+  "city": "Los Angeles",
+  "latitude": 34.0522,
+  "longitude": -118.2437,
+  "temperature_c": 15.1,
+  "temperature_max_c": 15.8,
+  "temperature_min_c": 11.6,
+  "apparent_temperature_c": 14.3,
+  "humidity_pct": 94,
+  "precipitation_mm": 12.4,
+  "cloud_cover_pct": 100,
+  "wind_speed_kmh": 15.1,
+  "wind_direction_deg": 155,
+  "surface_pressure_hpa": 1003.0,
+  "pressure_msl_hpa": 1013.9,
+  "uv_index_max": 0.4,
+  "weather_code": 3,
+  "observed_at": "2026-12-30T18:00"
+}
