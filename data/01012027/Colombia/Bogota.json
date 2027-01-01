@@ -1,0 +1,22 @@
+{
+  "date": "01012027",
+  "iso_date": "2027-01-01",
+  "country": "Colombia",
+  "city": "Bogota",
+  "latitude": 4.711,
+  "longitude": -74.0721,
+  "temperature_c": 15.7,
+  "temperature_max_c": 22.8,
+  "temperature_min_c": 11.2,
+  "apparent_temperature_c": 16.2,
+  "humidity_pct": 83,
+  "precipitation_mm": 2.4,
+  "cloud_cover_pct": 91,
+  "wind_speed_kmh": 2.9,
+  "wind_direction_deg": 120,
+  "surface_pressure_hpa": 757.3,
+  "pressure_msl_hpa": 1016.2,
+  "uv_index_max": 7.7,
+  "weather_code": 3,
+  "observed_at": "2026-12-31T20:00"
+}

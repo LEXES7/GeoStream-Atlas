@@ -1,0 +1,22 @@
+{
+  "date": "01012027",
+  "iso_date": "2027-01-01",
+  "country": "France",
+  "city": "Paris",
+  "latitude": 48.8566,
+  "longitude": 2.3522,
+  "temperature_c": 4.8,
+  "temperature_max_c": 10.6,
+  "temperature_min_c": 4.5,
+  "apparent_temperature_c": 0.9,
+  "humidity_pct": 84,
+  "precipitation_mm": 16.6,
+  "cloud_cover_pct": 92,
+  "wind_speed_kmh": 15.0,
+  "wind_direction_deg": 228,
+  "surface_pressure_hpa": 1001.4,
+  "pressure_msl_hpa": 1005.8,
+  "uv_index_max": 1.2,
+  "weather_code": 3,
+  "observed_at": "2027-01-01T02:00"
+}

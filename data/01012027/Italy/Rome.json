@@ -1,0 +1,22 @@
+{
+  "date": "01012027",
+  "iso_date": "2027-01-01",
+  "country": "Italy",
+  "city": "Rome",
+  "latitude": 41.9028,
+  "longitude": 12.4964,
+  "temperature_c": 11.1,
+  "temperature_max_c": 14.2,
+  "temperature_min_c": 6.9,
+  "apparent_temperature_c": 10.4,
+  "humidity_pct": 89,
+  "precipitation_mm": 0.2,
+  "cloud_cover_pct": 43,
+  "wind_speed_kmh": 3.6,
+  "wind_direction_deg": 217,
+  "surface_pressure_hpa": 1004.3,
+  "pressure_msl_hpa": 1011.3,
+  "uv_index_max": 2.4,
+  "weather_code": 1,
+  "observed_at": "2027-01-01T02:00"
+}
