@@ -1,0 +1,22 @@
+{
+  "date": "01022027",
+  "iso_date": "2027-01-02",
+  "country": "Vietnam",
+  "city": "Hanoi",
+  "latitude": 21.0278,
+  "longitude": 105.8342,
+  "temperature_c": 16.9,
+  "temperature_max_c": 17.1,
+  "temperature_min_c": 14.7,
+  "apparent_temperature_c": 14.5,
+  "humidity_pct": 52,
+  "precipitation_mm": 0.0,
+  "cloud_cover_pct": 100,
+  "wind_speed_kmh": 11.7,
+  "wind_direction_deg": 34,
+  "surface_pressure_hpa": 1024.9,
+  "pressure_msl_hpa": 1027.1,
+  "uv_index_max": 4.35,
+  "weather_code": 3,
+  "observed_at": "2027-01-02T12:00"
+}
